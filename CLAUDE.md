@@ -36,7 +36,7 @@ A single-page personal portfolio for Tanishka Jain (data scientist, AI engineer,
 
 ## Ideas for later (only if Tanishka asks)
 
-1. CV: done. A small "README ↗" button in the hero and contact opens `assets/Tanishka_Jain_CV.pdf` in a new tab (no download attribute). Only the PDF lives in the project; re-export it whenever the CV changes.
+1. CV: done. A small "README ↗" button in the hero and contact opens `assets/Tanishka_Jain_CV_AIML_Engineer.pdf` in a new tab (no download attribute). Only the PDF lives in the project; re-export it whenever the CV changes.
 2. Credential links: the `verify` field and link are built; only the URLs are missing.
 3. AI assistant: built (text). Messages go through the contact workflow. Later: move the rate limits to Upstash, optionally add voice.
 4. Analytics with a consent banner (Plausible or Vercel Analytics).
